@@ -47,7 +47,7 @@ if REPENTOGON then
   
   mod.flagStatus = 0 -- 0 (mouse), 1 (flag), 2 (special)
   mod.prizeStatus = 0 -- 0 (off), 1 (pickups), 2 (pickups or item)
-  mod.squareSize = 50 -- 40, 50, 60
+  mod.squareSize = 50 -- 30, 40, 50, 60, 70, 80, 90
   mod.colorPreset = 'dark' -- off, dark, light
   mod.firstClickIsZero = true
   mod.numbersEnabled = true
@@ -124,7 +124,7 @@ if REPENTOGON then
         mod:updateColors(mod.globalData[v.s], v.s, w, h)
       end
     end)
-    ImGui.AddCombobox('shenanigansTabMinesweeperSettings', 'shenanigansCmbMinesweeperSettingSize', 'Size', nil, { 40, 50, 60 }, 1, true)
+    ImGui.AddCombobox('shenanigansTabMinesweeperSettings', 'shenanigansCmbMinesweeperSettingSize', 'Size', nil, { 30, 40, 50, 60, 70, 80, 90 }, 2, true)
     ImGui.AddCallback('shenanigansCmbMinesweeperSettingSize', ImGuiCallback.DeactivatedAfterEdit, function(_, s)
       mod.squareSize = tonumber(s)
       for _, v in ipairs({
