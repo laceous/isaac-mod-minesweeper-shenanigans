@@ -67,6 +67,7 @@ if REPENTOGON then
     ImGui.AddElement('shenanigansMenu', 'shenanigansMenuItemMinesweeper', ImGuiElement.MenuItem, mod.bomb .. ' Minesweeper Shenanigans')
     ImGui.CreateWindow('shenanigansWindowMinesweeper', 'Minesweeper Shenanigans')
     ImGui.LinkWindowToElement('shenanigansWindowMinesweeper', 'shenanigansMenuItemMinesweeper')
+    ImGui.SetWindowFlags('shenanigansWindowMinesweeper', ImGuiWindowFlags.HorizontalScrollbar)
     
     ImGui.AddTabBar('shenanigansWindowMinesweeper', 'shenanigansTabBarMinesweeper')
     ImGui.AddTab('shenanigansTabBarMinesweeper', 'shenanigansTabMinesweeperBeginner', 'Beginner')
